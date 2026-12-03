@@ -211,6 +211,7 @@ INSERT INTO "runs" VALUES(41,'2026-11-28T18:53:10+00:00','2026-11-28T18:53:11+00
 INSERT INTO "runs" VALUES(42,'2026-11-29T19:12:36+00:00','2026-11-29T19:12:36+00:00',136,0,0,NULL);
 INSERT INTO "runs" VALUES(43,'2026-12-01T00:02:25+00:00','2026-12-01T00:02:26+00:00',136,0,0,NULL);
 INSERT INTO "runs" VALUES(44,'2026-12-02T08:55:40+00:00','2026-12-02T08:55:40+00:00',136,0,0,NULL);
+INSERT INTO "runs" VALUES(45,'2026-12-03T13:19:05+00:00','2026-12-03T13:19:06+00:00',136,0,0,NULL);
 CREATE TABLE works (
     id               TEXT PRIMARY KEY,
     doi              TEXT,
@@ -389,5 +390,5 @@ CREATE INDEX works_title_key ON works(title_key);
 CREATE INDEX works_status ON works(status, alerted_at);
 CREATE INDEX works_review ON works(review_status);
 DELETE FROM "sqlite_sequence";
-INSERT INTO "sqlite_sequence" VALUES('runs',44);
+INSERT INTO "sqlite_sequence" VALUES('runs',45);
 COMMIT;
